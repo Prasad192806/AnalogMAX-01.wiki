@@ -876,12 +876,23 @@ The TEI0010 module needs one single power supply of 5.0V nominal.
 
 There are the following dependencies on how the initial voltage of the extern power supply is distributed to the on-board DCDC converters:
 
+<table>
+      <body>
+             <tr>
+                   <td><p align="center"><img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg" width="500" height="300"></p></td>
+             </tr>
+      </tody>
+</table>
+
 **Figure: Power Distribution**
 
 ### Power Consumption
 
-**Table: Module power consumption**
+FPGA   | Design  | Typical Power, 25C ambient
+ ----- |  ------ |   -----------------------
+Intel® MAX® 10 10M08 FPGA SoC	| Not configured   | TBD*
 
+**Table: Module power consumption**
 Actual power consumption depends on the FPGA design and ambient temperature.
 
 ### Power-On Sequence
@@ -890,9 +901,103 @@ There is no specific or special power-on sequence, just one single power source 
 
 ### Power Rails
 
-**Table: Connector power pin description
+<table>
+    <thead>
+        <tr>
+            <th>Connector Designator</th>
+            <th>VCC / VCCIO Schematic Name</th>
+            <th>Voltage</th>  
+            <th>Direction</th>  
+            <th>Pins</th>  
+            <th>Notes</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td rowspan=3>J2</td>
+            <td>5V</td>
+            <td>5.0V</td>
+            <td>Out</td>
+            <td>Pin 14</td>
+            <td>-</td>
+        </tr>
+        <tr>
+            <td>VIN</td>
+            <td>5.0V</td>
+            <td>In</td>
+            <td>Pin 13</td>
+            <td>-</td>
+        </tr>
+        <tr>
+            <td>3.3V</td>
+            <td>3.3V</td>
+            <td>Out</td>
+            <td>Pin 12</td>
+            <td>-</td>
+        </tr>
+        <tr>
+            <td>J6</td>
+            <td>5V</td>
+            <td>5.0V</td>
+            <td>Out</td>
+            <td>Pin 6.12</td>
+            <td>-</td>
+        </tr>
+        <tr>
+            <td>J9</td>
+            <td>USB_VBUS</td>
+            <td>5.0V</td>
+            <td>In</td>
+            <td>Pin 1</td>
+            <td>-</td>
+        </tr>
+   </tbody>
+<table>
+
+****Table: Connector power pin description**
 
 ### Bank Voltages
+
+<table>
+    <thead>
+        <tr>
+            <th>Bank</th>
+            <th>Voltage</th>
+            <th>Voltage Range</th>  
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>2</td>
+            <td>3.3V</td>
+            <td rowspan=7>all bank voltages fixed</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>3.3V</td>
+        </tr>
+        <tr>
+            <td>5</td>
+            <td>3.3V</td>
+        </tr>
+        <tr>
+            <td>6</td>
+            <td>3.3V</td>
+        </tr>
+        <tr>
+            <td>1A</td>
+            <td>1.8V</td>
+        </tr>
+        <tr>
+            <td>1B</td>
+            <td>3.3V</td>
+        </tr>
+        <tr>
+            <td>8</td>
+            <td>3.3V</td>
+        </tr>
+   </tbody>
+<table>
 
 **Table: FPGA SoC VCCO bank voltages**
 
@@ -900,13 +1005,6 @@ There is no specific or special power-on sequence, just one single power source 
 
 ### Absolute Maximum Ratings
 
-**Table: Module absolute maximum ratings**
-
-### Recommended Operating Conditions
-
-**Table: Recommended Operating Conditions**
-
 ### Physical Dimensions
 
-
-
+![](https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/Image1.jpg)
