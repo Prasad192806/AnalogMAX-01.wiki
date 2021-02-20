@@ -1005,6 +1005,28 @@ There is no specific or special power-on sequence, just one single power source 
 
 ### Absolute Maximum Ratings
 
+Parameter | Min | Max | Units  | Reference document
+-----| -----| -----| ---------- | ---------
+VIN supply voltage (5.0V nominal) | 4.75 |  5.25 | V |
+I/O Input voltage for FPGA I/O bank | –0.5 | 4.12 | V | Intel® MAX® 10 datasheet
+Voltage on ADC/DAC IC U12 pins | -0.3 | 3.6 | V | AD5592R datasheet
+Analog reference voltage on IC U12 | -0.3 | 3.6 | V | AD5592R datasheet
+Storage Temperature | -40 | +90 | °C | LED R6C-AL1M2VY/3T datasheet
+
+**Table: Module absolute maximum ratings**
+
+### Recommended Operating Conditions
+
+Parameter | Min | Max | Units  | Reference document
+-----| -----| -----| ---------- | ---------
+VIN supply voltage (5.0V nominal) | 4.75 |  5.25 | V |
+I/O Input voltage for FPGA I/O bank | –0.5 | 3.6 | V | Intel® MAX® 10 datasheet
+Voltage on ADC/DAC IC U12 pins | 0 | 3.3 | V | AD5592R datasheet
+Analog reference voltage on IC U12 | 1 | 3.3 | V | AD5592R datasheet
+Operating temperature range | 0 | +70 | °C | Winbond datasheet W9864G6GT
+
+**Table: Recommended Operating Conditions**
+
 ### Physical Dimensions
 
 ![](https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/Image1.jpg)
