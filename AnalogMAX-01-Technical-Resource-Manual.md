@@ -681,7 +681,7 @@ On the TEI0010 board, there is a 3-axis MEMS accelerometer present provided by A
 
 ### Smoke Detector
 
-The TEI0010 board is equipped with the Analog Devices ADPD188BI optical module for smoke detection. The smoke detector IC has two digital GPIO's, I²C and SPI serial bus as interface for the data output and as control and configuration interface. The smoke detector IC has an integrated 128-byte FIFO buffer for conversed analog values. The values of the internal 14-bit ADC are enhanced for more precision to 20 bits, on the 32-bit output register averaged ADC values with a precision of 27 bits are available. For configurable interrupts and timing signals etc., the smoke detector IC offers two GPIO's, which are routed to the FPGA.
+The TEI0010 board is equipped with the Analog Devices ADPD188BI optical module for smoke detection. The smoke detector IC has two digital GPIO's, I²C and SPI serial bus as the interface for the data output and as control and configuration interface. The smoke detector IC has an integrated 128-byte FIFO buffer for conversed analog values. The values of the internal 14-bit ADC are enhanced for more precision to 20 bits, on the 32-bit output register averaged ADC values with a precision of 27 bits are available. For configurable interrupts and timing signals etc., the smoke detector IC offers two GPIO's, which are routed to the FPGA.
 
 <table>
     <thead>
@@ -866,7 +866,7 @@ All connectors are for 100mil headers, all connector locations are in a 100mil (
 
 ### Power Consumption
 
-To power-up, a module, power supply with a minimum current capability of 1A is recommended.
+To power up, a module, a power supply with a minimum current capability of 1A is recommended.
 
 ### Power Supply
 
